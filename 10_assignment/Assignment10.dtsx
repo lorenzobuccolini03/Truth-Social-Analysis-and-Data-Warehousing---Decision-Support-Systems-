@@ -1,0 +1,3314 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/29/2026 11:56:43 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="UTENTE-Q3NL7IKE"
+  DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
+  DTS:DTSID="{23B044FF-9852-404D-9B5F-B5F9F6206365}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5270.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{D6B7A033-4425-4660-B4BC-D86B98DC4377}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[131.114.50.57.Group_ID_25_DB.Group_ID_25]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{BEB8AED1-5504-46C8-8BA4-928229B8C577}"
+      DTS:ObjectName="131.114.50.57.Group_ID_25_DB.Group_ID_25">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_25;Initial Catalog=Group_ID_25_DB;Provider=SQLNCLI11.1;Persist Security Info=True;Application Name=SSIS-Package-{BEB8AED1-5504-46C8-8BA4-928229B8C577}131.114.50.57.Group_ID_25_DB.Group_ID_25;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAxVL6Sch7bke+cCk19AaqZgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACMnHAqMyF2SucsbqC9XeEw4qU48Py8o7P8Q5XWAF3w+wAAAAAOgAAAAAIAACAAAAAZsIXjOWPtIdtDwCmQsLiGu9e09Y36kxQcGmuI5r3huiAAAABUa1gmwGT4I8TFRidYj14o8/bVLNIlwKbVk51ElSQn80AAAAD3WkkwKIyP3AcmldCZmdLkJWeRMK37Q54uP5Cn1viEy0kbRtUf4lb2xRT9aSxr+/+S7iLHYHEYa9xnsPrwR1do</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Assignment10 Results]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{D479A737-3F8B-4507-AC8B-79A751CFA4AC}"
+      DTS:ObjectName="Assignment10 Results">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[$Package::OutputFilePath]</DTS:PropertyExpression>
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\Users\LDS\Desktop\assignment10_results.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="255"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Category"
+              DTS:DTSID="{59A42702-6D83-4B3F-A885-020747318412}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="21"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PostCount"
+              DTS:DTSID="{2FAB1A0B-11BC-4737-9464-F51E6245B84D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="21"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotalLikes"
+              DTS:DTSID="{3767D4AE-31E2-4819-8575-64298D5DDB2E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="21"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotalPostsAll"
+              DTS:DTSID="{DFEDFFB6-6BEC-436A-984B-38DA5A6D762F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="21"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotalLikesAll"
+              DTS:DTSID="{2FF6DE66-1C70-4675-8411-C5A4A85321D2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AvgLikesCategory"
+              DTS:DTSID="{0A61B061-4D70-48BA-99F3-4580BF6FDDDC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AvgLikesOthers"
+              DTS:DTSID="{BEE8AC85-73F6-4C73-A53C-664149C38138}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LikesRatio"
+              DTS:DTSID="{3BEB769B-D943-4A3C-93E5-B7E5F9DDBED9}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:PackageParameters>
+    <DTS:PackageParameter
+      DTS:CreationName=""
+      DTS:DataType="8"
+      DTS:Description="Output CSV file path"
+      DTS:DTSID="{485CB180-11AC-4C81-9942-4827EC53E0DB}"
+      DTS:ObjectName="OutputFilePath">
+      <DTS:Property
+        DTS:DataType="8"
+        DTS:Name="ParameterValue">C:\Users\LDS\Desktop\assignment10_results.csv</DTS:Property>
+    </DTS:PackageParameter>
+  </DTS:PackageParameters>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Category Likes Analysis"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{DC235CD0-7AFF-45D6-91F0-011A6203934E}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Category Likes Analysis"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Category Likes Analysis\Add JoinKey to Categories"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Add JoinKey to Categories"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Add JoinKey to Categories.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Category Likes Analysis\Add JoinKey to Categories.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output].Columns[JoinKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output].Columns[JoinKey]"
+                      name="JoinKey"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">1</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">1</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Add JoinKey to Categories.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Add JoinKey to Global Totals"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Add JoinKey to Global Totals"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output].Columns[JoinKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output].Columns[JoinKey]"
+                      name="JoinKey"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">1</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">1</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Aggregate Likes by Category"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Aggregate Likes by Category"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Aggregate Likes by Category.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Aggregate Likes by Category.Inputs[Aggregate Input 1].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Aggregate Likes by Category.Inputs[Aggregate Input 1].Columns[LikeCountClean]"
+                      cachedDataType="ui8"
+                      cachedName="LikeCountClean"
+                      lineageId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output].Columns[LikeCountClean]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[Category]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]"
+                      name="PostCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\0:invalid}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">2</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]"
+                      name="TotalLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output].Columns[LikeCountClean]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Calculate Average Likes"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Calculate Average Likes"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input].Columns[PostCount]"
+                      cachedDataType="ui8"
+                      cachedName="PostCount"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input].Columns[TotalLikes]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikes"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input].Columns[TotalPostsAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalPostsAll"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input].Columns[TotalLikesAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikesAll"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikesAll]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesCategory]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesCategory]"
+                      name="AvgLikesCategory"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">((DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]} == 0.0) ? NULL(DT_R8) : (DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]} / (DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">((DT_R8)PostCount == 0.0) ? NULL(DT_R8) : (DT_R8)TotalLikes / (DT_R8)PostCount</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]"
+                      name="AvgLikesOthers"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]} == #{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]} ? NULL(DT_R8) : ((DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikesAll]} - (DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]}) / ((DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]} - (DT_R8)#{Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TotalPostsAll == PostCount ? NULL(DT_R8) : ((DT_R8)TotalLikesAll - (DT_R8)TotalLikes) / ((DT_R8)TotalPostsAll - (DT_R8)PostCount)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Calculate Global Totals"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Calculate Global Totals"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Calculate Global Totals.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Global Totals.Inputs[Aggregate Input 1].Columns[PostCount]"
+                      cachedDataType="ui8"
+                      cachedName="PostCount"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Global Totals.Inputs[Aggregate Input 1].Columns[TotalLikes]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikes"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalPostsAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalPostsAll]"
+                      name="TotalPostsAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalLikesAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalLikesAll]"
+                      name="TotalLikesAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Calculate Likes Ratio"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Calculate Likes Ratio"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input].Columns[AvgLikesCategory]"
+                      cachedDataType="r8"
+                      cachedName="AvgLikesCategory"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesCategory]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input].Columns[AvgLikesOthers]"
+                      cachedDataType="r8"
+                      cachedName="AvgLikesOthers"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Output].Columns[LikesRatio]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Output].Columns[LikesRatio]"
+                      name="LikesRatio"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[ISNULL](#{Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]}) || #{Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]} == 0.0 ? NULL(DT_R8) : #{Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesCategory]} / #{Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">ISNULL(AvgLikesOthers) || AvgLikesOthers == 0.0 ? NULL(DT_R8) : AvgLikesCategory / AvgLikesOthers</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Count Likes per Post"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Count Likes per Post"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Count Likes per Post.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Count Likes per Post.Inputs[Aggregate Input 1].Columns[PostKey]"
+                      cachedDataType="i4"
+                      cachedName="PostKey"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[PostKey]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[PostKey]"
+                      name="PostKey">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[PostKey]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[LikeCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[LikeCount]"
+                      name="LikeCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\Category Likes Analysis\0:invalid}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">2</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Export Assignment10 Results"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="Export Assignment10 Results"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Category Likes Analysis\Export Assignment10 Results.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Assignment10 Results]"
+                  connectionManagerRefId="Package.ConnectionManagers[Assignment10 Results]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[Category]"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[PostCount]"
+                      cachedDataType="ui8"
+                      cachedName="PostCount"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[PostCount]"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[TotalLikes]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikes"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalLikes]"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[TotalPostsAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalPostsAll"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalPostsAll]"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[TotalLikesAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikesAll"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalLikesAll]"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikesAll]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[AvgLikesCategory]"
+                      cachedDataType="r8"
+                      cachedName="AvgLikesCategory"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[AvgLikesCategory]"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesCategory]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[AvgLikesOthers]"
+                      cachedDataType="r8"
+                      cachedName="AvgLikesOthers"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[AvgLikesOthers]"
+                      lineageId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output].Columns[AvgLikesOthers]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].Columns[LikesRatio]"
+                      cachedDataType="r8"
+                      cachedName="LikesRatio"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[LikesRatio]"
+                      lineageId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Output].Columns[LikesRatio]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      name="Category" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[PostCount]"
+                      dataType="ui8"
+                      name="PostCount" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalLikes]"
+                      dataType="ui8"
+                      name="TotalLikes" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalPostsAll]"
+                      dataType="ui8"
+                      name="TotalPostsAll" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[TotalLikesAll]"
+                      dataType="ui8"
+                      name="TotalLikesAll" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[AvgLikesCategory]"
+                      dataType="r8"
+                      name="AvgLikesCategory" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[AvgLikesOthers]"
+                      dataType="r8"
+                      name="AvgLikesOthers" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input].ExternalColumns[LikesRatio]"
+                      dataType="r8"
+                      name="LikesRatio" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Filter Like Events"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Filter Like Events"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input].Columns[EventTypeCode]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="EventTypeCode"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[EventTypeCode]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Like Events.Outputs[Like Events]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Like Events"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">#{Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[EventTypeCode]} == "LI"</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">EventTypeCode == "LI"</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Like Events.Outputs[Other Events]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Other Events"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Like Events.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Filter Like Events.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Filter Like Events.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Filter Like Events.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Filter Like Events.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Filter Valid Posts"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Filter Valid Posts"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input].Columns[PublicationDate]"
+                      cachedDataType="dbDate"
+                      cachedName="PublicationDate"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Valid Posts]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Valid Posts"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">![ISNULL](#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]}) &amp;&amp; [YEAR](#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]}) &gt;= 2022 &amp;&amp; [YEAR](#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]}) &lt;= 2024 &amp;&amp; #{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]} != "Unknown" &amp;&amp; #{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]} != "Unclassified"</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">!ISNULL(PublicationDate) &amp;&amp; YEAR(PublicationDate) &gt;= 2022 &amp;&amp; YEAR(PublicationDate) &lt;= 2024 &amp;&amp; Category != "Unknown" &amp;&amp; Category != "Unclassified"</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Excluded Posts]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Excluded Posts"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Join Categories with Global Totals"
+              componentClassID="Microsoft.MergeJoin"
+              contactInfo="Merge Join;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Combine two sorted data flows into one using the FULL, LEFT, or INNER join. We recommend this transformation when data flows can be sorted at their sources."
+              name="Join Categories with Global Totals"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of join to perform."
+                  name="JoinType"
+                  typeConverter="JoinType">2</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the number of columns in the ordering key."
+                  name="NumKeyColumns">1</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the null values are treated as equal values."
+                  name="TreatNullsAsEqual">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Indicates the requested maximum buffers per input before blocking."
+                  name="MaxBuffersPerInput">5</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Left Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[JoinKey]"
+                      cachedDataType="i4"
+                      cachedName="JoinKey"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[JoinKey]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[PostCount]"
+                      cachedDataType="ui8"
+                      cachedName="PostCount"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[PostCount]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[TotalLikes]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikes"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[TotalLikes]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Right Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input].Columns[JoinKey]"
+                      cachedDataType="i4"
+                      cachedName="JoinKey"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[JoinKey]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input].Columns[TotalPostsAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalPostsAll"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalPostsAll]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input].Columns[TotalLikesAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikesAll"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalLikesAll]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output]"
+                  name="Merge Join Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[PostCount]"
+                      name="PostCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[PostCount]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikes]"
+                      name="TotalLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input].Columns[TotalLikes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalPostsAll]"
+                      name="TotalPostsAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input].Columns[TotalPostsAll]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikesAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output].Columns[TotalLikesAll]"
+                      name="TotalLikesAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input].Columns[TotalLikesAll]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Join Posts with Likes"
+              componentClassID="Microsoft.MergeJoin"
+              contactInfo="Merge Join;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Combine two sorted data flows into one using the FULL, LEFT, or INNER join. We recommend this transformation when data flows can be sorted at their sources."
+              name="Join Posts with Likes"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of join to perform."
+                  name="JoinType"
+                  typeConverter="JoinType">1</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the number of columns in the ordering key."
+                  name="NumKeyColumns">1</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the null values are treated as equal values."
+                  name="TreatNullsAsEqual">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Indicates the requested maximum buffers per input before blocking."
+                  name="MaxBuffersPerInput">5</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Left Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input].Columns[PostKey]"
+                      cachedDataType="i4"
+                      cachedName="PostKey"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[PostKey]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[Category]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Right Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Right Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Right Input].Columns[PostKey]"
+                      cachedDataType="i4"
+                      cachedName="PostKey"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[PostKey]" />
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Right Input].Columns[LikeCount]"
+                      cachedDataType="ui8"
+                      cachedName="LikeCount"
+                      lineageId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[LikeCount]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output]"
+                  isSorted="true"
+                  name="Merge Join Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[PostKey]"
+                      name="PostKey"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input].Columns[PostKey]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[LikeCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[LikeCount]"
+                      name="LikeCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Right Input].Columns[LikeCount]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Multicast"
+              componentClassID="Microsoft.Multicast"
+              contactInfo="Multicast;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Distributes every input row to every row in one or more outputs. For example, branch your data flow to make a copy of data so that some values can be masked before sharing with external partners."
+              name="Multicast">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Multicast.Inputs[Multicast Input 1]"
+                  name="Multicast Input 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Multicast.Outputs[Multicast Output 1]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 1"
+                  synchronousInputId="Package\Category Likes Analysis\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Multicast.Outputs[Multicast Output 2]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 2"
+                  synchronousInputId="Package\Category Likes Analysis\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Multicast.Outputs[Multicast Output 3]"
+                  dangling="true"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 3"
+                  synchronousInputId="Package\Category Likes Analysis\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Read DimPost_IS"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="Read DimPost_IS"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[DimPost_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Category Likes Analysis\Read DimPost_IS.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_25_DB.Group_ID_25]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_25_DB.Group_ID_25]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PostKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PostKey]"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PostKey]"
+                      name="PostKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PublicationDate]"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]"
+                      name="PublicationDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[Category]"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]"
+                      name="Category"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PostKey]"
+                      dataType="i4"
+                      name="PostKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[IntegratedPostID]"
+                      dataType="i8"
+                      name="IntegratedPostID" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PublicationDate]"
+                      dataType="dbDate"
+                      name="PublicationDate" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PublicationTime]"
+                      dataType="dbTime2"
+                      name="PublicationTime" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      name="Category" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[Is_Retruth]"
+                      dataType="bool"
+                      name="Is_Retruth" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[Is_Reply]"
+                      dataType="bool"
+                      name="Is_Reply" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[RetruthedPostKey]"
+                      dataType="i4"
+                      name="RetruthedPostKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[IsRetruthOfTrump]"
+                      dataType="bool"
+                      name="IsRetruthOfTrump" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[TextLength]"
+                      dataType="i4"
+                      name="TextLength" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[WordCount]"
+                      dataType="i4"
+                      name="WordCount" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[PNGCount]"
+                      dataType="i4"
+                      name="PNGCount" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[JPGCount]"
+                      dataType="i4"
+                      name="JPGCount" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].ExternalColumns[GIFCount]"
+                      dataType="i4"
+                      name="GIFCount" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[PostKey]"
+                      name="PostKey" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[PublicationDate]"
+                      dataType="dbDate"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[PublicationDate]"
+                      name="PublicationDate" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Error Output].Columns[Category]"
+                      name="Category" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Read FactEvent_IS"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="Read FactEvent_IS"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[FactEvent_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Category Likes Analysis\Read FactEvent_IS.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_25_DB.Group_ID_25]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_25_DB.Group_ID_25]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[PostKey]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[PostKey]"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[PostKey]"
+                      name="PostKey"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[EventTypeCode]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[EventTypeCode]"
+                      length="3"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].Columns[EventTypeCode]"
+                      name="EventTypeCode"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[EventKey]"
+                      dataType="i8"
+                      name="EventKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[SourceEventID]"
+                      dataType="i8"
+                      name="SourceEventID" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[PostKey]"
+                      dataType="i4"
+                      name="PostKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[ActorUserKey]"
+                      dataType="i4"
+                      name="ActorUserKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[PostAuthorUserKey]"
+                      dataType="i4"
+                      name="PostAuthorUserKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[EventDateKey]"
+                      dataType="i4"
+                      name="EventDateKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[EventTimeKey]"
+                      dataType="i2"
+                      name="EventTimeKey" />
+                    <externalMetadataColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output].ExternalColumns[EventTypeCode]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="EventTypeCode" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[PostKey]"
+                      name="PostKey" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[EventTypeCode]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Error Output].Columns[EventTypeCode]"
+                      name="EventTypeCode" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Replace Null Likes with Zero"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Replace Null Likes with Zero"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Inputs[Derived Column Input].Columns[LikeCount]"
+                      cachedDataType="ui8"
+                      cachedName="LikeCount"
+                      lineageId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[LikeCount]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\Category Likes Analysis\Replace Null Likes with Zero.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output].Columns[LikeCountClean]"
+                      dataType="ui8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output].Columns[LikeCountClean]"
+                      name="LikeCountClean"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[ISNULL](#{Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[LikeCount]}) ? (DT_UI8)0 : #{Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output].Columns[LikeCount]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">ISNULL(LikeCount) ? (DT_UI8)0 : LikeCount</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\Category Likes Analysis\Replace Null Likes with Zero.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Sort Categories by JoinKey"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort Categories by JoinKey"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[Category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input].Columns[PostCount]"
+                      cachedDataType="ui8"
+                      cachedName="PostCount"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input].Columns[TotalLikes]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikes"
+                      lineageId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input].Columns[JoinKey]"
+                      cachedDataType="i4"
+                      cachedName="JoinKey"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output].Columns[JoinKey]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[PostCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[PostCount]"
+                      name="PostCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[PostCount]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[TotalLikes]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[TotalLikes]"
+                      name="TotalLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1].Columns[TotalLikes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[JoinKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output].Columns[JoinKey]"
+                      name="JoinKey"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output].Columns[JoinKey]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort Global Totals by JoinKey"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Inputs[Sort Input].Columns[TotalPostsAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalPostsAll"
+                      lineageId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalPostsAll]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Inputs[Sort Input].Columns[TotalLikesAll]"
+                      cachedDataType="ui8"
+                      cachedName="TotalLikesAll"
+                      lineageId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalLikesAll]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Inputs[Sort Input].Columns[JoinKey]"
+                      cachedDataType="i4"
+                      cachedName="JoinKey"
+                      lineageId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output].Columns[JoinKey]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalPostsAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalPostsAll]"
+                      name="TotalPostsAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalPostsAll]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalLikesAll]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[TotalLikesAll]"
+                      name="TotalLikesAll">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1].Columns[TotalLikesAll]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[JoinKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output].Columns[JoinKey]"
+                      name="JoinKey"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output].Columns[JoinKey]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Sort Likes by PostKeys"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort Likes by PostKeys"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Inputs[Sort Input].Columns[PostKey]"
+                      cachedDataType="i4"
+                      cachedName="PostKey"
+                      lineageId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[PostKey]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Inputs[Sort Input].Columns[LikeCount]"
+                      cachedDataType="ui8"
+                      cachedName="LikeCount"
+                      lineageId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[LikeCount]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[PostKey]"
+                      name="PostKey"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[PostKey]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[LikeCount]"
+                      dataType="ui8"
+                      lineageId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output].Columns[LikeCount]"
+                      name="LikeCount">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1].Columns[LikeCount]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort Valid Posts by PostKey"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Inputs[Sort Input].Columns[PostKey]"
+                      cachedDataType="i4"
+                      cachedName="PostKey"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PostKey]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Inputs[Sort Input].Columns[PublicationDate]"
+                      cachedDataType="dbDate"
+                      cachedName="PublicationDate"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Inputs[Sort Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Category"
+                      lineageId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[PostKey]"
+                      dataType="i4"
+                      lineageId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[PostKey]"
+                      name="PostKey"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PostKey]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[PublicationDate]"
+                      dataType="dbDate"
+                      lineageId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[PublicationDate]"
+                      name="PublicationDate">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[PublicationDate]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[Category]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Category Likes Analysis.Paths[Aggregate Output 1]"
+              endId="Package\Category Likes Analysis\Multicast.Inputs[Multicast Input 1]"
+              name="Aggregate Output 1"
+              startId="Package\Category Likes Analysis\Aggregate Likes by Category.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Aggregate Output 11]"
+              endId="Package\Category Likes Analysis\Sort Likes by PostKeys.Inputs[Sort Input]"
+              name="Aggregate Output 1"
+              startId="Package\Category Likes Analysis\Count Likes per Post.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Aggregate Output 12]"
+              endId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Inputs[Derived Column Input]"
+              name="Aggregate Output 1"
+              startId="Package\Category Likes Analysis\Calculate Global Totals.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Derived Column Output]"
+              endId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Inputs[Sort Input]"
+              name="Derived Column Output"
+              startId="Package\Category Likes Analysis\Add JoinKey to Global Totals.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Derived Column Output1]"
+              endId="Package\Category Likes Analysis\Sort Categories by JoinKey.Inputs[Sort Input]"
+              name="Derived Column Output"
+              startId="Package\Category Likes Analysis\Add JoinKey to Categories.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Derived Column Output2]"
+              endId="Package\Category Likes Analysis\Calculate Likes Ratio.Inputs[Derived Column Input]"
+              name="Derived Column Output"
+              startId="Package\Category Likes Analysis\Calculate Average Likes.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Derived Column Output3]"
+              endId="Package\Category Likes Analysis\Aggregate Likes by Category.Inputs[Aggregate Input 1]"
+              name="Derived Column Output"
+              startId="Package\Category Likes Analysis\Replace Null Likes with Zero.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Derived Column Output4]"
+              endId="Package\Category Likes Analysis\Export Assignment10 Results.Inputs[Flat File Destination Input]"
+              name="Derived Column Output"
+              startId="Package\Category Likes Analysis\Calculate Likes Ratio.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Like Events]"
+              endId="Package\Category Likes Analysis\Count Likes per Post.Inputs[Aggregate Input 1]"
+              name="Like Events"
+              startId="Package\Category Likes Analysis\Filter Like Events.Outputs[Like Events]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Merge Join Output1]"
+              endId="Package\Category Likes Analysis\Replace Null Likes with Zero.Inputs[Derived Column Input]"
+              name="Merge Join Output"
+              startId="Package\Category Likes Analysis\Join Posts with Likes.Outputs[Merge Join Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Merge Join Output]"
+              endId="Package\Category Likes Analysis\Calculate Average Likes.Inputs[Derived Column Input]"
+              name="Merge Join Output"
+              startId="Package\Category Likes Analysis\Join Categories with Global Totals.Outputs[Merge Join Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Multicast Output 1]"
+              endId="Package\Category Likes Analysis\Calculate Global Totals.Inputs[Aggregate Input 1]"
+              name="Multicast Output 1"
+              startId="Package\Category Likes Analysis\Multicast.Outputs[Multicast Output 1]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Multicast Output 2]"
+              endId="Package\Category Likes Analysis\Add JoinKey to Categories.Inputs[Derived Column Input]"
+              name="Multicast Output 2"
+              startId="Package\Category Likes Analysis\Multicast.Outputs[Multicast Output 2]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[OLE DB Source Output]"
+              endId="Package\Category Likes Analysis\Filter Valid Posts.Inputs[Conditional Split Input]"
+              name="OLE DB Source Output"
+              startId="Package\Category Likes Analysis\Read DimPost_IS.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[OLE DB Source Output1]"
+              endId="Package\Category Likes Analysis\Filter Like Events.Inputs[Conditional Split Input]"
+              name="OLE DB Source Output"
+              startId="Package\Category Likes Analysis\Read FactEvent_IS.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Sort Output]"
+              endId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Right Input]"
+              name="Sort Output"
+              startId="Package\Category Likes Analysis\Sort Likes by PostKeys.Outputs[Sort Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Sort Output1]"
+              endId="Package\Category Likes Analysis\Join Posts with Likes.Inputs[Merge Join Left Input]"
+              name="Sort Output"
+              startId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Outputs[Sort Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Sort Output2]"
+              endId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Left Input]"
+              name="Sort Output"
+              startId="Package\Category Likes Analysis\Sort Categories by JoinKey.Outputs[Sort Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Sort Output3]"
+              endId="Package\Category Likes Analysis\Join Categories with Global Totals.Inputs[Merge Join Right Input]"
+              name="Sort Output"
+              startId="Package\Category Likes Analysis\Sort Global Totals by JoinKey.Outputs[Sort Output]" />
+            <path
+              refId="Package\Category Likes Analysis.Paths[Valid Posts]"
+              endId="Package\Category Likes Analysis\Sort Valid Posts by PostKey.Inputs[Sort Input]"
+              name="Valid Posts"
+              startId="Package\Category Likes Analysis\Filter Valid Posts.Outputs[Valid Posts]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="189,42"
+          Id="Package\Category Likes Analysis"
+          TopLeft="183,79" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Category Likes Analysis">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="185,42"
+          Id="Package\Category Likes Analysis\Sort Likes by PostKeys"
+          TopLeft="532,224" />
+        <NodeLayout
+          Size="207,42"
+          Id="Package\Category Likes Analysis\Sort Valid Posts by PostKey"
+          TopLeft="91,162" />
+        <NodeLayout
+          Size="159,42"
+          Id="Package\Category Likes Analysis\Filter Like Events"
+          TopLeft="523,88" />
+        <NodeLayout
+          Size="160,42"
+          Id="Package\Category Likes Analysis\Read DimPost_IS"
+          TopLeft="107,27" />
+        <NodeLayout
+          Size="186,42"
+          Id="Package\Category Likes Analysis\Calculate Global Totals"
+          TopLeft="499,584" />
+        <NodeLayout
+          Size="168,42"
+          Id="Package\Category Likes Analysis\Read FactEvent_IS"
+          TopLeft="525,29" />
+        <NodeLayout
+          Size="175,42"
+          Id="Package\Category Likes Analysis\Count Likes per Post"
+          TopLeft="510,158" />
+        <NodeLayout
+          Size="238,42"
+          Id="Package\Category Likes Analysis\Join Categories with Global Totals"
+          TopLeft="369,818" />
+        <NodeLayout
+          Size="214,42"
+          Id="Package\Category Likes Analysis\Aggregate Likes by Category"
+          TopLeft="341,445" />
+        <NodeLayout
+          Size="205,42"
+          Id="Package\Category Likes Analysis\Sort Categories by JoinKey"
+          TopLeft="253,663" />
+        <NodeLayout
+          Size="216,42"
+          Id="Package\Category Likes Analysis\Export Assignment10 Results"
+          TopLeft="417,1072" />
+        <NodeLayout
+          Size="211,42"
+          Id="Package\Category Likes Analysis\Replace Null Likes with Zero"
+          TopLeft="345,364" />
+        <NodeLayout
+          Size="120,42"
+          Id="Package\Category Likes Analysis\Multicast"
+          TopLeft="389,518" />
+        <NodeLayout
+          Size="176,42"
+          Id="Package\Category Likes Analysis\Calculate Likes Ratio"
+          TopLeft="417,965" />
+        <NodeLayout
+          Size="190,42"
+          Id="Package\Category Likes Analysis\Calculate Average Likes"
+          TopLeft="416,889" />
+        <NodeLayout
+          Size="216,42"
+          Id="Package\Category Likes Analysis\Sort Global Totals by JoinKey"
+          TopLeft="569,722" />
+        <NodeLayout
+          Size="213,42"
+          Id="Package\Category Likes Analysis\Add JoinKey to Global Totals"
+          TopLeft="505,657" />
+        <NodeLayout
+          Size="176,42"
+          Id="Package\Category Likes Analysis\Join Posts with Likes"
+          TopLeft="332,295" />
+        <NodeLayout
+          Size="157,42"
+          Id="Package\Category Likes Analysis\Filter Valid Posts"
+          TopLeft="105,92" />
+        <NodeLayout
+          Size="202,42"
+          Id="Package\Category Likes Analysis\Add JoinKey to Categories"
+          TopLeft="238,584" />
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Derived Column Output2]"
+          TopLeft="508,931">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,34"
+              Start="0,0"
+              End="0,26.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,26.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Derived Column Output1]"
+          TopLeft="339,626">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="16.5,37"
+              Start="0,0"
+              End="16.5,29.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.5"
+                    Point2="0,18.5"
+                    Point3="4,18.5" />
+                  <mssgle:LineSegment
+                    End="12.5,18.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="12.5,18.5"
+                    Point2="16.5,18.5"
+                    Point3="16.5,22.5" />
+                  <mssgle:LineSegment
+                    End="16.5,29.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Derived Column Output]"
+          TopLeft="611.5,699">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="65.5,23"
+              Start="0,0"
+              End="65.5,15.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,7.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,7.5"
+                    Point2="0,11.5"
+                    Point3="4,11.5" />
+                  <mssgle:LineSegment
+                    End="61.5,11.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="61.5,11.5"
+                    Point2="65.5,11.5"
+                    Point3="65.5,15.5" />
+                  <mssgle:LineSegment
+                    End="65.5,15.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Aggregate Output 12]"
+          TopLeft="592,626">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="19.5,31"
+              Start="0,0"
+              End="19.5,23.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,11.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,11.5"
+                    Point2="0,15.5"
+                    Point3="4,15.5" />
+                  <mssgle:LineSegment
+                    End="15.5,15.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="15.5,15.5"
+                    Point2="19.5,15.5"
+                    Point3="19.5,19.5" />
+                  <mssgle:LineSegment
+                    End="19.5,23.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Aggregate Output 11]"
+          TopLeft="597.5,200">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="27,24"
+              Start="0,0"
+              End="27,16.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,8" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,8"
+                    Point2="0,12"
+                    Point3="4,12" />
+                  <mssgle:LineSegment
+                    End="23,12" />
+                  <mssgle:CubicBezierSegment
+                    Point1="23,12"
+                    Point2="27,12"
+                    Point3="27,16" />
+                  <mssgle:LineSegment
+                    End="27,16.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Aggregate Output 1]"
+          TopLeft="448.5,487">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,31"
+              Start="0,0"
+              End="0,23.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Valid Posts]"
+          TopLeft="183.5,134">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="11,28"
+              Start="0,0"
+              End="11,20.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10"
+                    Point2="0,14"
+                    Point3="4,14" />
+                  <mssgle:LineSegment
+                    End="7,14" />
+                  <mssgle:CubicBezierSegment
+                    Point1="7,14"
+                    Point2="11,14"
+                    Point3="11,18" />
+                  <mssgle:LineSegment
+                    End="11,20.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-19.25576171875,19,49.5115234375,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Sort Output3]"
+          TopLeft="677,764">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-150.666666666667,54"
+              Start="0,0"
+              End="-150.666666666667,46.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,28.1836393989983" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,28.1836393989983"
+                    Point2="0,32.1836393989983"
+                    Point3="-4,32.1836393989983" />
+                  <mssgle:LineSegment
+                    End="-146.666666666667,32.1836393989983" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-146.666666666667,32.1836393989983"
+                    Point2="-150.666666666667,32.1836393989983"
+                    Point3="-150.666666666667,36.1836393989983" />
+                  <mssgle:LineSegment
+                    End="-150.666666666667,46.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Sort Output2]"
+          TopLeft="355.5,705">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="94.1666666666666,113"
+              Start="0,0"
+              End="94.1666666666666,105.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,63.347245409015" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,63.347245409015"
+                    Point2="0,67.347245409015"
+                    Point3="4,67.347245409015" />
+                  <mssgle:LineSegment
+                    End="90.1666666666666,67.347245409015" />
+                  <mssgle:CubicBezierSegment
+                    Point1="90.1666666666666,67.347245409015"
+                    Point2="94.1666666666666,67.347245409015"
+                    Point3="94.1666666666666,71.347245409015" />
+                  <mssgle:LineSegment
+                    End="94.1666666666666,105.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Sort Output1]"
+          TopLeft="194.5,204">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="197.5,91"
+              Start="0,0"
+              End="197.5,83.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,50.1081081081081" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,50.1081081081081"
+                    Point2="0,54.1081081081081"
+                    Point3="4,54.1081081081081" />
+                  <mssgle:LineSegment
+                    End="193.5,54.1081081081081" />
+                  <mssgle:CubicBezierSegment
+                    Point1="193.5,54.1081081081081"
+                    Point2="197.5,54.1081081081081"
+                    Point3="197.5,58.1081081081081" />
+                  <mssgle:LineSegment
+                    End="197.5,83.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Sort Output]"
+          TopLeft="624.5,266">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-176.5,29"
+              Start="0,0"
+              End="-176.5,21.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.2432432432432" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.2432432432432"
+                    Point2="0,17.2432432432432"
+                    Point3="-4,17.2432432432432" />
+                  <mssgle:LineSegment
+                    End="-172.5,17.2432432432432" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-172.5,17.2432432432432"
+                    Point2="-176.5,17.2432432432432"
+                    Point3="-176.5,21.2432432432432" />
+                  <mssgle:LineSegment
+                    End="-176.5,21.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[OLE DB Source Output1]"
+          TopLeft="693,50">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-11,59"
+              Start="0,0"
+              End="-3.5,59">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="18.5,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="18.5,0"
+                    Point2="22.5,0"
+                    Point3="22.5,4" />
+                  <mssgle:LineSegment
+                    End="22.5,55" />
+                  <mssgle:CubicBezierSegment
+                    Point1="22.5,55"
+                    Point2="22.5,59"
+                    Point3="18.5,59" />
+                  <mssgle:LineSegment
+                    End="-3.5,59" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[OLE DB Source Output]"
+          TopLeft="185.25,69">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,23"
+              Start="0,0"
+              End="0,15.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Multicast Output 2]"
+          TopLeft="430.333333333333,560">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-91.3333333333333,24"
+              Start="0,0"
+              End="-91.3333333333333,16.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,5.78947368421052" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,5.78947368421052"
+                    Point2="0,9.78947368421052"
+                    Point3="-4,9.78947368421052" />
+                  <mssgle:LineSegment
+                    End="-87.3333333333333,9.78947368421052" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-87.3333333333333,9.78947368421052"
+                    Point2="-91.3333333333333,9.78947368421052"
+                    Point3="-91.3333333333333,13.7894736842105" />
+                  <mssgle:LineSegment
+                    End="-91.3333333333333,16.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Multicast Output 1]"
+          TopLeft="449,560">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="143,24"
+              Start="0,0"
+              End="143,16.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,8" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,8"
+                    Point2="0,12"
+                    Point3="4,12" />
+                  <mssgle:LineSegment
+                    End="139,12" />
+                  <mssgle:CubicBezierSegment
+                    Point1="139,12"
+                    Point2="143,12"
+                    Point3="143,16" />
+                  <mssgle:LineSegment
+                    End="143,16.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Merge Join Output1]"
+          TopLeft="420,337">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="30.5,27"
+              Start="0,0"
+              End="30.5,19.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,9.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,9.5"
+                    Point2="0,13.5"
+                    Point3="4,13.5" />
+                  <mssgle:LineSegment
+                    End="26.5,13.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="26.5,13.5"
+                    Point2="30.5,13.5"
+                    Point3="30.5,17.5" />
+                  <mssgle:LineSegment
+                    End="30.5,19.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Merge Join Output]"
+          TopLeft="488,860">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="23,29"
+              Start="0,0"
+              End="23,21.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10.5"
+                    Point2="0,14.5"
+                    Point3="4,14.5" />
+                  <mssgle:LineSegment
+                    End="19,14.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="19,14.5"
+                    Point2="23,14.5"
+                    Point3="23,18.5" />
+                  <mssgle:LineSegment
+                    End="23,21.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Like Events]"
+          TopLeft="600,130">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,28"
+              Start="0,0"
+              End="0,20.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-25.472578125,5.38525390625,50.94515625,9.7294921875"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Derived Column Output4]"
+          TopLeft="505,1007">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="20,65"
+              Start="0,0"
+              End="20,57.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,28.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,28.5"
+                    Point2="0,32.5"
+                    Point3="4,32.5" />
+                  <mssgle:LineSegment
+                    End="16,32.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16,32.5"
+                    Point2="20,32.5"
+                    Point3="20,36.5" />
+                  <mssgle:LineSegment
+                    End="20,57.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Category Likes Analysis.Paths[Derived Column Output3]"
+          TopLeft="449.25,406">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,39"
+              Start="0,0"
+              End="0,31.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Category Likes Analysis\Read DimPost_IS">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Category Likes Analysis\Read FactEvent_IS">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
