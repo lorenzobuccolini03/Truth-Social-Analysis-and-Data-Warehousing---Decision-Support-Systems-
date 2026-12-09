@@ -1,18 +1,18 @@
-﻿<?xml version="1.0"?>
-<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+<?xml version="1.0"?>
+<DTS:Executable DTS:ProtectionLevel="0" xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:refId="Package"
-  DTS:CreationDate="11/29/2026 3:21:33 PM"
+  DTS:CreationDate="12/9/2026 3:52:11 PM"
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="DESKTOP-C9H42GS"
   DTS:CreatorName="DESKTOP-C9H42GS\melid"
-  DTS:DTSID="{E31663F0-251E-4B1C-A00F-F70B672D3150}"
+  DTS:DTSID="{53CE0646-BD0C-4A1B-839D-52BB4240726F}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="1033"
-  DTS:ObjectName="ASS8_optimized"
+  DTS:ObjectName="Assignment8"
   DTS:PackageType="5"
-  DTS:VersionBuild="12"
-  DTS:VersionGUID="{F4E1CC1A-D0C3-43C5-AA5D-92820A54DF1B}">
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{0924C03F-31B8-44B9-984A-830C958082DF}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -26,10 +26,7 @@
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
           DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_25;Initial Catalog=Group_ID_25_DB;Provider=SQLOLEDB.1;Persist Security Info=True;Application Name=SSIS-ASS8-{91BA1217-9805-4253-9A81-E32F21038CAE}131.114.50.57.Group_ID_25_DB.Group_ID_25;Auto Translate=False;">
-          <DTS:Password
-            DTS:Name="Password"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAeMHF7eV4MUCd07fOze+0oQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACEob7nlbEX4MdLetEERiuBIL6XSd4BQ/wdmBenAcBdFQAAAAAOgAAAAAIAACAAAABocqH3AzUCfXQR0yXtuYgTWU5pG5MYLkjUipD9s0HCAiAAAADnOtv82sPZMCD24YpGrtzTKJ695UKI6ZeSXd+MYyBqekAAAABHfTK3dqT7ESBBaXvAzW/hbhJGjILhSvJ03/YIs7x2Pf0QNzNto0rBlzGM+4h8ef3upkYYZV54M8UIX4JGVexp</DTS:Password>
+          
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -52,10 +49,19 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="255"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Username"
+              DTS:DTSID="{3B5A4930-8236-4152-9CD2-CE03D8218686}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
               DTS:DataType="21"
               DTS:TextQualified="True"
               DTS:ObjectName="Night_Count"
-              DTS:DTSID="{40D37D6D-9CE5-4776-BED5-E93FE200A305}"
+              DTS:DTSID="{2E1DC763-D225-4855-9EE2-70AB2D1C107F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -63,25 +69,7 @@
               DTS:DataType="21"
               DTS:TextQualified="True"
               DTS:ObjectName="Day_Count"
-              DTS:DTSID="{01E6D009-4D51-49AB-8D3E-B1418A6A4C2E}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="3"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="EventTypeCode"
-              DTS:DTSID="{A5706DF7-630D-422A-B082-3FC6E42C5957}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="255"
-              DTS:DataType="130"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Username"
-              DTS:DTSID="{29D445F8-4D25-4D1E-BB6B-E0FE3409BEC5}"
+              DTS:DTSID="{019D59C0-3E18-4635-BC08-D9789A05AB3F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -89,69 +77,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="Night-day score"
-              DTS:DTSID="{6BC6B091-26B3-4DE2-8FBC-0A2371A80075}"
-              DTS:CreationName="" />
-          </DTS:FlatFileColumns>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[Optimized_released Events]"
-      DTS:CreationName="FLATFILE"
-      DTS:DTSID="{79406751-06FF-4E1C-B38B-F39F4DCD51E4}"
-      DTS:ObjectName="Optimized_released Events">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:Format="Delimited"
-          DTS:LocaleID="1033"
-          DTS:HeaderRowDelimiter="_x000D__x000A_"
-          DTS:ColumnNamesInFirstDataRow="True"
-          DTS:RowDelimiter=""
-          DTS:TextQualifier="_x003C_none_x003E_"
-          DTS:CodePage="1252"
-          DTS:ConnectionString="C:\Users\melid\OneDrive\Desktop\LDS truth social project\LDS truth social project\ASS8_Like_Events_optimized.csv">
-          <DTS:FlatFileColumns>
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="21"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Night_Count"
-              DTS:DTSID="{C8279A4A-2930-455E-9570-5E1688D657F3}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="21"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Day_Count"
-              DTS:DTSID="{D4C4C2A9-EC0E-494B-A3E2-45B2C5326B30}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="3"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="EventTypeCode"
-              DTS:DTSID="{FB0472EC-A91D-47AF-8A5A-D2291C7A8DE8}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="255"
-              DTS:DataType="130"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Username"
-              DTS:DTSID="{9FF6439B-04BC-4B86-80FA-5E5AE2E3CDEA}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x000D__x000A_"
-              DTS:DataType="5"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Night-day score"
-              DTS:DTSID="{8B2D398E-8E66-4AF9-9DCE-1BED17A2065B}"
+              DTS:DTSID="{2EAEE5CD-9776-4412-ABF6-23A1D66F6918}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -176,10 +102,19 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="255"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Username"
+              DTS:DTSID="{5AE4F3D3-D42D-4DA5-8545-C5CBBF9911D1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
               DTS:DataType="21"
               DTS:TextQualified="True"
               DTS:ObjectName="Night_Count"
-              DTS:DTSID="{15C98623-B39B-473F-B636-AE5E4C055CED}"
+              DTS:DTSID="{F32DCA50-3B07-4E8C-A2FB-E124CB896C28}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -187,25 +122,7 @@
               DTS:DataType="21"
               DTS:TextQualified="True"
               DTS:ObjectName="Day_Count"
-              DTS:DTSID="{D23551B1-6EDF-45AE-B5BE-D9BE73C5181D}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="3"
-              DTS:DataType="129"
-              DTS:TextQualified="True"
-              DTS:ObjectName="EventTypeCode"
-              DTS:DTSID="{AFE691F9-95C3-414D-A344-9C8C2C46A405}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="255"
-              DTS:DataType="130"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Username"
-              DTS:DTSID="{BC6648C5-6D6A-4AEE-9D48-BCF7C39CEA99}"
+              DTS:DTSID="{860DA29B-B225-4B94-8342-08EE9787F205}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -213,62 +130,7 @@
               DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="Night-day score"
-              DTS:DTSID="{5E88779D-4F5E-4CD3-B9AD-829AFB150A67}"
-              DTS:CreationName="" />
-          </DTS:FlatFileColumns>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[released Night Day Score]"
-      DTS:CreationName="FLATFILE"
-      DTS:DTSID="{FCD2CCA9-2C4E-4216-B236-8D45ACA5D33F}"
-      DTS:ObjectName="released Night Day Score">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:Format="Delimited"
-          DTS:LocaleID="1033"
-          DTS:HeaderRowDelimiter="_x000D__x000A_"
-          DTS:ColumnNamesInFirstDataRow="True"
-          DTS:RowDelimiter=""
-          DTS:TextQualifier="_x003C_none_x003E_"
-          DTS:CodePage="1252"
-          DTS:ConnectionString="C:\Users\melid\OneDrive\Desktop\LDS truth social project\LDS truth social project\ASS8_Released_Events.csv">
-          <DTS:FlatFileColumns>
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:MaximumWidth="255"
-              DTS:DataType="130"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Username"
-              DTS:DTSID="{C90FC22C-66E1-41E9-B0A2-661EF03DDF3C}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="21"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Night Count"
-              DTS:DTSID="{2B200F83-54E7-4DF3-8887-3591C0A094BF}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="21"
-              DTS:TextQualified="True"
-              DTS:ObjectName="day_count"
-              DTS:DTSID="{C40EC7B3-CC0A-466F-8979-6120D8CA29CF}"
-              DTS:CreationName="" />
-            <DTS:FlatFileColumn
-              DTS:ColumnType="Delimited"
-              DTS:ColumnDelimiter="_x000D__x000A_"
-              DTS:DataType="131"
-              DTS:DataPrecision="38"
-              DTS:DataScale="16"
-              DTS:TextQualified="True"
-              DTS:ObjectName="Night-day score"
-              DTS:DTSID="{5AC150F8-820B-4E17-A390-C072834BA3C7}"
+              DTS:DTSID="{DB6A5B97-C3BF-48A9-8B57-111AE5E74223}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -281,7 +143,7 @@
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
-      DTS:DTSID="{73F13BDB-C62A-4513-90E8-68DD26FC8A0F}"
+      DTS:DTSID="{269b5521-f62b-4500-bd64-214272d48015}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
       DTS:ObjectName="Data Flow Task"
@@ -291,6 +153,95 @@
         <pipeline
           version="1">
           <components>
+            <component
+              refId="Package\Data Flow Task\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input].Columns[ActorUserKey]"
+                      cachedDataType="i4"
+                      cachedName="ActorUserKey"
+                      lineageId="Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output].Columns[ActorUserKey]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task\Conditional Split.Outputs[known Actors]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="known Actors"
+                  synchronousInputId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">#{Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output].Columns[ActorUserKey]} != 1</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">ActorUserKey != 1</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Data Flow Task\Conditional Split.Outputs[Unknow actor]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Unknow actor"
+                  synchronousInputId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Data Flow Task\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
             <component
               refId="Package\Data Flow Task\Count Night Events"
               componentClassID="Microsoft.Aggregate"
@@ -664,6 +615,97 @@
               </outputs>
             </component>
             <component
+              refId="Package\Data Flow Task\Creation and like events"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Creation and like events"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input].Columns[EventTypeCode]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="EventTypeCode"
+                      lineageId="Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output].Columns[EventTypeCode]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task\Creation and like events.Outputs[Creation and likes]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Creation and likes"
+                  synchronousInputId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">#{Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output].Columns[EventTypeCode]} == "CR" || #{Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output].Columns[EventTypeCode]} == "LI"</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">EventTypeCode == "CR" || EventTypeCode == "LI"</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Data Flow Task\Creation and like events.Outputs[others events]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="others events"
+                  synchronousInputId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Data Flow Task\Creation and like events.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\Creation and like events.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\Creation and like events.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\Creation and like events.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\Creation and like events.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
               refId="Package\Data Flow Task\Creation Event"
               componentClassID="Microsoft.FlatFileDestination"
               contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
@@ -713,17 +755,17 @@
                       externalMetadataColumnId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].ExternalColumns[Night-day score]"
                       lineageId="Package\Data Flow Task\Night_day Score.Outputs[Derived Column Output].Columns[Night-day score]" />
                     <inputColumn
-                      refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].Columns[Night_Count]"
+                      refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].Columns[Night Count]"
                       cachedDataType="ui8"
-                      cachedName="Night_Count"
+                      cachedName="Night Count"
                       externalMetadataColumnId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].ExternalColumns[Night_Count]"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]" />
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]" />
                     <inputColumn
-                      refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].Columns[Day_Count]"
+                      refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].Columns[day_count]"
                       cachedDataType="ui8"
-                      cachedName="Day_Count"
+                      cachedName="day_count"
                       externalMetadataColumnId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].ExternalColumns[Day_Count]"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]" />
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
@@ -744,12 +786,6 @@
                       refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].ExternalColumns[Day_Count]"
                       dataType="ui8"
                       name="Day_Count" />
-                    <externalMetadataColumn
-                      refId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input].ExternalColumns[EventTypeCode]"
-                      codePage="1252"
-                      dataType="str"
-                      length="3"
-                      name="EventTypeCode" />
                   </externalMetadataColumns>
                 </input>
               </inputs>
@@ -1128,9 +1164,37 @@ where [refTable].[UserKey] = ?</property>
                 </output>
                 <output
                   refId="Package\Data Flow Task\Event Period.Outputs[Night_event]"
-                  description="Default Output of the Conditional Split Transformation"
+                  description="Output 2 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
                   exclusionGroup="1"
                   name="Night_event"
+                  synchronousInputId="Package\Data Flow Task\Event Period.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">#{Package\Data Flow Task\DimTime.Outputs[Lookup Match Output].Columns[DayPeriod]} == "Night"</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">DayPeriod == "Night"</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">1</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Data Flow Task\Event Period.Outputs[Unknown_event]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Unknown_event"
                   synchronousInputId="Package\Data Flow Task\Event Period.Inputs[Conditional Split Input]">
                   <properties>
                     <property
@@ -1184,6 +1248,12 @@ where [refTable].[UserKey] = ?</property>
                       cachedLength="3"
                       cachedName="EventTypeCode"
                       lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\Event type.Inputs[Conditional Split Input].Columns[Username]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Username"
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Username]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -1203,13 +1273,13 @@ where [refTable].[UserKey] = ?</property>
                       containsID="true"
                       dataType="System.String"
                       description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
-                      name="Expression">#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]} == "CR"</property>
+                      name="Expression">([ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Username]}) || [ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]})) ?  FALSE  : #{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]} == "CR"</property>
                     <property
                       containsID="true"
                       dataType="System.String"
                       description="Specifies the friendly version of the expression. This expression version uses column names."
                       expressionType="Notify"
-                      name="FriendlyExpression">EventTypeCode == "CR"</property>
+                      name="FriendlyExpression">(ISNULL(Username) || ISNULL(EventTypeCode)) ?  FALSE  : EventTypeCode == "CR"</property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
@@ -1231,13 +1301,13 @@ where [refTable].[UserKey] = ?</property>
                       containsID="true"
                       dataType="System.String"
                       description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
-                      name="Expression">#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]} == "LI"</property>
+                      name="Expression">([ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Username]}) || [ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]})) ?  FALSE  : #{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]} == "LI"</property>
                     <property
                       containsID="true"
                       dataType="System.String"
                       description="Specifies the friendly version of the expression. This expression version uses column names."
                       expressionType="Notify"
-                      name="FriendlyExpression">EventTypeCode == "LI"</property>
+                      name="FriendlyExpression">(ISNULL(Username) || ISNULL(EventTypeCode)) ?  FALSE  : EventTypeCode == "LI"</property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
@@ -1501,17 +1571,17 @@ where [refTable].[UserKey] = ?</property>
                       externalMetadataColumnId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].ExternalColumns[Night-day score]"
                       lineageId="Package\Data Flow Task\Night_day Score.Outputs[Derived Column Output].Columns[Night-day score]" />
                     <inputColumn
-                      refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].Columns[Day_Count]"
+                      refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].Columns[day_count]"
                       cachedDataType="ui8"
-                      cachedName="Day_Count"
+                      cachedName="day_count"
                       externalMetadataColumnId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].ExternalColumns[Day_Count]"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]" />
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]" />
                     <inputColumn
-                      refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].Columns[Night_Count]"
+                      refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].Columns[Night Count]"
                       cachedDataType="ui8"
-                      cachedName="Night_Count"
+                      cachedName="Night Count"
                       externalMetadataColumnId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].ExternalColumns[Night_Count]"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]" />
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
@@ -1532,12 +1602,6 @@ where [refTable].[UserKey] = ?</property>
                       refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].ExternalColumns[Day_Count]"
                       dataType="ui8"
                       name="Day_Count" />
-                    <externalMetadataColumn
-                      refId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input].ExternalColumns[EventTypeCode]"
-                      codePage="1252"
-                      dataType="str"
-                      length="3"
-                      name="EventTypeCode" />
                   </externalMetadataColumns>
                 </input>
               </inputs>
@@ -1554,7 +1618,7 @@ where [refTable].[UserKey] = ?</property>
                   dataType="System.Int32"
                   description="Specifies the type of join to perform."
                   name="JoinType"
-                  typeConverter="JoinType">2</property>
+                  typeConverter="JoinType">0</property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the number of columns in the ordering key."
@@ -1646,10 +1710,10 @@ where [refTable].[UserKey] = ?</property>
                   name="Merge Join Output">
                   <outputColumns>
                     <outputColumn
-                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]"
+                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]"
                       dataType="ui8"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]"
-                      name="Night_Count">
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]"
+                      name="Night Count">
                       <properties>
                         <property
                           containsID="true"
@@ -1659,31 +1723,16 @@ where [refTable].[UserKey] = ?</property>
                       </properties>
                     </outputColumn>
                     <outputColumn
-                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]"
+                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]"
                       dataType="ui8"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]"
-                      name="Day_Count">
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]"
+                      name="day_count">
                       <properties>
                         <property
                           containsID="true"
                           dataType="System.Int32"
                           description="The input column associated with this output column"
                           name="InputColumnID">#{Package\Data Flow Task\Merge Join.Inputs[Merge Join Left Input].Columns[day_count]}</property>
-                      </properties>
-                    </outputColumn>
-                    <outputColumn
-                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]"
-                      codePage="1252"
-                      dataType="str"
-                      length="3"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]"
-                      name="EventTypeCode">
-                      <properties>
-                        <property
-                          containsID="true"
-                          dataType="System.Int32"
-                          description="The input column associated with this output column"
-                          name="InputColumnID">#{Package\Data Flow Task\Merge Join.Inputs[Merge Join Left Input].Columns[EventTypeCode]}</property>
                       </properties>
                     </outputColumn>
                     <outputColumn
@@ -1698,6 +1747,21 @@ where [refTable].[UserKey] = ?</property>
                           dataType="System.Int32"
                           description="The input column associated with this output column"
                           name="InputColumnID">#{Package\Data Flow Task\Merge Join.Inputs[Merge Join Left Input].Columns[Username]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[EventTypeCode]"
+                      name="EventTypeCode">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\Data Flow Task\Merge Join.Inputs[Merge Join Right Input].Columns[EventTypeCode]}</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -1719,15 +1783,15 @@ where [refTable].[UserKey] = ?</property>
                   name="Derived Column Input">
                   <inputColumns>
                     <inputColumn
-                      refId="Package\Data Flow Task\Night_day Score.Inputs[Derived Column Input].Columns[Night_Count]"
+                      refId="Package\Data Flow Task\Night_day Score.Inputs[Derived Column Input].Columns[Night Count]"
                       cachedDataType="ui8"
-                      cachedName="Night_Count"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]" />
+                      cachedName="Night Count"
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]" />
                     <inputColumn
-                      refId="Package\Data Flow Task\Night_day Score.Inputs[Derived Column Input].Columns[Day_Count]"
+                      refId="Package\Data Flow Task\Night_day Score.Inputs[Derived Column Input].Columns[day_count]"
                       cachedDataType="ui8"
-                      cachedName="Day_Count"
-                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]" />
+                      cachedName="day_count"
+                      lineageId="Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]" />
                   </inputColumns>
                   <externalMetadataColumns />
                 </input>
@@ -1753,13 +1817,13 @@ where [refTable].[UserKey] = ?</property>
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Expression"
-                          name="Expression">#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]} == (DT_UI8)0 ? NULL(DT_R8) : (DT_R8)#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night_Count]} / (DT_R8)#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Day_Count]}</property>
+                          name="Expression">([ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]}) || [ISNULL](#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]})) ? NULL(DT_R8) : ((#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]} == (DT_UI8)0 || #{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]} == (DT_UI8)0) ? NULL(DT_R8) : (DT_R8)#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[Night Count]} / (DT_R8)#{Package\Data Flow Task\Merge Join.Outputs[Merge Join Output].Columns[day_count]})</property>
                         <property
                           containsID="true"
                           dataType="System.String"
                           description="Derived Column Friendly Expression"
                           expressionType="Notify"
-                          name="FriendlyExpression">Day_Count == (DT_UI8)0 ? NULL(DT_R8) : (DT_R8)Night_Count / (DT_R8)Day_Count</property>
+                          name="FriendlyExpression">(ISNULL([Night Count]) || ISNULL(day_count)) ? NULL(DT_R8) : (([Night Count] == (DT_UI8)0 || day_count == (DT_UI8)0) ? NULL(DT_R8) : (DT_R8)[Night Count] / (DT_R8)day_count)</property>
                       </properties>
                     </outputColumn>
                   </outputColumns>
@@ -2131,6 +2195,11 @@ where [refTable].[UserKey] = ?</property>
               name="Aggregate Output 1"
               startId="Package\Data Flow Task\count_day event.Outputs[Aggregate Output 1]" />
             <path
+              refId="Package\Data Flow Task.Paths[Creation and likes]"
+              endId="Package\Data Flow Task\DimUser.Inputs[Lookup Input]"
+              name="Creation and likes"
+              startId="Package\Data Flow Task\Creation and like events.Outputs[Creation and likes]" />
+            <path
               refId="Package\Data Flow Task.Paths[Creation Events]"
               endId="Package\Data Flow Task\Creation Event.Inputs[Flat File Destination Input]"
               name="Creation Events"
@@ -2146,18 +2215,23 @@ where [refTable].[UserKey] = ?</property>
               name="Derived Column Output"
               startId="Package\Data Flow Task\Night_day Score.Outputs[Derived Column Output]" />
             <path
+              refId="Package\Data Flow Task.Paths[known Actors]"
+              endId="Package\Data Flow Task\Event Period.Inputs[Conditional Split Input]"
+              name="known Actors"
+              startId="Package\Data Flow Task\Conditional Split.Outputs[known Actors]" />
+            <path
               refId="Package\Data Flow Task.Paths[Like Events]"
               endId="Package\Data Flow Task\Like Event.Inputs[Flat File Destination Input]"
               name="Like Events"
               startId="Package\Data Flow Task\Event type.Outputs[Like Events]" />
             <path
               refId="Package\Data Flow Task.Paths[Lookup Match Output]"
-              endId="Package\Data Flow Task\DimUser.Inputs[Lookup Input]"
+              endId="Package\Data Flow Task\Conditional Split.Inputs[Conditional Split Input]"
               name="Lookup Match Output"
               startId="Package\Data Flow Task\DimTime.Outputs[Lookup Match Output]" />
             <path
               refId="Package\Data Flow Task.Paths[Lookup Match Output1]"
-              endId="Package\Data Flow Task\Event Period.Inputs[Conditional Split Input]"
+              endId="Package\Data Flow Task\DimTime.Inputs[Lookup Input]"
               name="Lookup Match Output"
               startId="Package\Data Flow Task\DimUser.Outputs[Lookup Match Output]" />
             <path
@@ -2172,7 +2246,7 @@ where [refTable].[UserKey] = ?</property>
               startId="Package\Data Flow Task\Event Period.Outputs[Night_event]" />
             <path
               refId="Package\Data Flow Task.Paths[OLE DB Source Output]"
-              endId="Package\Data Flow Task\DimTime.Inputs[Lookup Input]"
+              endId="Package\Data Flow Task\Creation and like events.Inputs[Conditional Split Input]"
               name="OLE DB Source Output"
               startId="Package\Data Flow Task\FactEvent.Outputs[OLE DB Source Output]" />
             <path
@@ -2205,7 +2279,7 @@ where [refTable].[UserKey] = ?</property>
         <NodeLayout
           Size="150.4,41.6"
           Id="Package\Data Flow Task"
-          TopLeft="95.0000002022301,68.8235293514382" />
+          TopLeft="146.428571740279,97.1176469736962" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
@@ -2215,84 +2289,284 @@ where [refTable].[UserKey] = ?</property>
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="118.4,41.6"
-          Id="Package\Data Flow Task\DimUser"
-          TopLeft="367.85714351249,65.3529411717784" />
-        <NodeLayout
-          Size="156.8,41.6"
-          Id="Package\Data Flow Task\count_day event"
-          TopLeft="499.183664186356,196.815127445156" />
-        <NodeLayout
-          Size="120,41.6"
-          Id="Package\Data Flow Task\DimTime"
-          TopLeft="212.142857466729,61.529411763365" />
-        <NodeLayout
-          Size="124.8,41.6"
-          Id="Package\Data Flow Task\FactEvent"
-          TopLeft="60,60" />
+          Size="129.6,44.8"
+          Id="Package\Data Flow Task\Merge Join"
+          TopLeft="816.326522089476,363.212185856363" />
         <NodeLayout
           Size="137.6,41.6"
           Id="Package\Data Flow Task\Event Period"
-          TopLeft="601.612235815941,70.697481085913" />
+          TopLeft="815.897950557813,100.329834001116" />
+        <NodeLayout
+          Size="124.8,41.6"
+          Id="Package\Data Flow Task\FactEvent"
+          TopLeft="29.3877550368753,23.9495798635323" />
+        <NodeLayout
+          Size="97.6,41.6"
+          Id="Package\Data Flow Task\Sort"
+          TopLeft="735.612236118221,293.059245024682" />
+        <NodeLayout
+          Size="155.2,41.6"
+          Id="Package\Data Flow Task\Night_day Score"
+          TopLeft="508.581633914512,362.063867409284" />
+        <NodeLayout
+          Size="127.2,41.6"
+          Id="Package\Data Flow Task\Like Event"
+          TopLeft="353.020415735227,463.235294845094" />
+        <NodeLayout
+          Size="120,41.6"
+          Id="Package\Data Flow Task\DimTime"
+          TopLeft="553.367347989025,24.4957983504482" />
+        <NodeLayout
+          Size="168.8,41.6"
+          Id="Package\Data Flow Task\Count Night Events"
+          TopLeft="909.897950774944,223.388656833628" />
         <NodeLayout
           Size="128.8,41.6"
           Id="Package\Data Flow Task\Event type"
           TopLeft="257.938778043271,359.957979495322" />
         <NodeLayout
-          Size="168.8,41.6"
-          Id="Package\Data Flow Task\Count Night Events"
-          TopLeft="695.612236033072,193.756303918425" />
+          Size="156.8,41.6"
+          Id="Package\Data Flow Task\count_day event"
+          TopLeft="713.469378928228,226.447480360359" />
         <NodeLayout
-          Size="129.6,44.8"
-          Id="Package\Data Flow Task\Merge Join"
-          TopLeft="602.040807347604,333.579832941161" />
-        <NodeLayout
-          Size="97.6,41.6"
-          Id="Package\Data Flow Task\Sort"
-          TopLeft="521.326521376349,263.42689210948" />
-        <NodeLayout
-          Size="106.4,41.6"
-          Id="Package\Data Flow Task\Sort 1"
-          TopLeft="719.897950370485,260.368068582749" />
-        <NodeLayout
-          Size="155.2,41.6"
-          Id="Package\Data Flow Task\Night_day Score"
-          TopLeft="235.367347618625,285.593279241019" />
+          Size="118.4,41.6"
+          Id="Package\Data Flow Task\DimUser"
+          TopLeft="335.816327117753,31.8151260751252" />
         <NodeLayout
           Size="147.2,41.6"
           Id="Package\Data Flow Task\Creation Event"
           TopLeft="139.367345472857,462.852100324835" />
         <NodeLayout
-          Size="127.2,41.6"
-          Id="Package\Data Flow Task\Like Event"
-          TopLeft="353.020415735227,463.235294845094" />
+          Size="106.4,41.6"
+          Id="Package\Data Flow Task\Sort 1"
+          TopLeft="934.183665112357,290.000421497951" />
+        <NodeLayout
+          Size="154.4,41.6"
+          Id="Package\Data Flow Task\Conditional Split"
+          TopLeft="770.663266946662,19.4432773464739" />
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Lookup Match Output]"
-          TopLeft="332.142857466729,84.2411764675717">
+          Id="Package\Data Flow Task.Paths[Sort Output1]"
+          TopLeft="987.383665112357,331.600421497951">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="35.7142860457606,0"
+              EndConnector="-85.9904763562137,31.6117643584118"
               Start="0,0"
-              End="28.2142860457606,0">
+              End="-85.9904763562137,24.1117643584118">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="28.2142860457606,0" />
+                    End="0,14.7357530221807" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.7357530221807"
+                    Point2="0,18.7357530221807"
+                    Point3="-4,18.7357530221807" />
+                  <mssgle:LineSegment
+                    End="-81.9904763562137,18.7357530221807" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-81.9904763562137,18.7357530221807"
+                    Point2="-85.9904763562137,18.7357530221807"
+                    Point3="-85.9904763562137,22.7357530221807" />
+                  <mssgle:LineSegment
+                    End="-85.9904763562137,24.1117643584118" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Sort Output]"
+          TopLeft="784.412236118221,334.659245024682">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="76.4476193045883,28.5529408316809"
+              Start="0,0"
+              End="76.4476193045883,21.0529408316809">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,12.9228405417035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.9228405417035"
+                    Point2="0,16.9228405417035"
+                    Point3="4,16.9228405417035" />
+                  <mssgle:LineSegment
+                    End="72.4476193045883,16.9228405417035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="72.4476193045883,16.9228405417035"
+                    Point2="76.4476193045883,16.9228405417035"
+                    Point3="76.4476193045883,20.9228405417035" />
+                  <mssgle:LineSegment
+                    End="76.4476193045883,21.0529408316809" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Night_event]"
+          TopLeft="906.297950557813,141.929834001116">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="88.0000002171311,81.458822832512"
+              Start="0,0"
+              End="88.0000002171311,73.958822832512">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.1453141180566" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,29.1453141180566"
+                    Point2="0,33.1453141180566"
+                    Point3="4,33.1453141180566" />
+                  <mssgle:LineSegment
+                    End="84.0000002171311,33.1453141180566" />
+                  <mssgle:CubicBezierSegment
+                    Point1="84.0000002171311,33.1453141180566"
+                    Point2="88.0000002171311,33.1453141180566"
+                    Point3="88.0000002171311,37.1453141180566" />
+                  <mssgle:LineSegment
+                    End="88.0000002171311,73.958822832512" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-34.0842436958697,5,96.3827734375,11.609375"
+              BoundingBox="16.7286133898156,38.1453141180566,54.5427734375,11.6630859375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Merge Join Output]"
+          TopLeft="816.326522089476,384.238026632824">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-152.544888174964,0"
+              Start="0,0"
+              End="-145.044888174964,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-145.044888174964,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Like Events]"
+          TopLeft="342.472111376604,401.557979495322">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="74.1483043586227,61.677315349772"
+              Start="0,0"
+              End="74.1483043586227,54.177315349772">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.1249922651832" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.1249922651832"
+                    Point2="0,25.1249922651832"
+                    Point3="4,25.1249922651832" />
+                  <mssgle:LineSegment
+                    End="70.1483043586227,25.1249922651832" />
+                  <mssgle:CubicBezierSegment
+                    Point1="70.1483043586227,25.1249922651832"
+                    Point2="74.1483043586227,25.1249922651832"
+                    Point3="74.1483043586227,29.1249922651832" />
+                  <mssgle:LineSegment
+                    End="74.1483043586227,54.177315349772" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="11.6015740543113,30.1249922651832,50.94515625,9.7294921875"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[known Actors]"
+          TopLeft="847.863266946663,61.0432773464739">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="36.8346836111505,39.2865566546421"
+              Start="0,0"
+              End="36.8346836111505,31.7865566546421">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.643278327321" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.643278327321"
+                    Point2="0,19.643278327321"
+                    Point3="4,19.643278327321" />
+                  <mssgle:LineSegment
+                    End="32.8346836111505,19.643278327321" />
+                  <mssgle:CubicBezierSegment
+                    Point1="32.8346836111505,19.643278327321"
+                    Point2="36.8346836111505,19.643278327321"
+                    Point3="36.8346836111505,23.643278327321" />
+                  <mssgle:LineSegment
+                    End="36.8346836111505,31.7865566546421" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-11.9368574131748,24.643278327321,60.7083984375,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Derived Column Output]"
+          TopLeft="508.581633914512,381.810923452303">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-121.842855871241,0"
+              Start="0,0"
+              End="-114.342855871241,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-114.342855871241,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
           Id="Package\Data Flow Task.Paths[Day_event]"
-          TopLeft="648.812235815941,112.297481085913">
+          TopLeft="863.097950557813,141.929834001116">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -2327,88 +2601,44 @@ where [refTable].[UserKey] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
-          TopLeft="184.8,81.5647058816825">
+          Id="Package\Data Flow Task.Paths[Creation Events]"
+          TopLeft="302.205444709938,401.557979495322">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="27.3428574667294,0"
+              EndConnector="-89.2380992370806,61.294120829513"
               Start="0,0"
-              End="19.8428574667294,0">
+              End="-89.2380992370806,53.794120829513">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="19.8428574667294,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Night_event]"
-          TopLeft="692.012235815941,112.297481085913">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="88.0000002171311,81.4588228325122"
-              Start="0,0"
-              End="88.0000002171311,73.9588228325122">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,29.1453141180567" />
+                    End="0,20.9688933931268" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,29.1453141180567"
-                    Point2="0,33.1453141180567"
-                    Point3="4,33.1453141180567" />
+                    Point1="0,20.9688933931268"
+                    Point2="0,24.9688933931268"
+                    Point3="-4,24.9688933931268" />
                   <mssgle:LineSegment
-                    End="84.0000002171311,33.1453141180567" />
+                    End="-85.2380992370806,24.9688933931268" />
                   <mssgle:CubicBezierSegment
-                    Point1="84.0000002171311,33.1453141180567"
-                    Point2="88.0000002171311,33.1453141180567"
-                    Point3="88.0000002171311,37.1453141180567" />
+                    Point1="-85.2380992370806,24.9688933931268"
+                    Point2="-89.2380992370806,24.9688933931268"
+                    Point3="-89.2380992370806,28.9688933931268" />
                   <mssgle:LineSegment
-                    End="88.0000002171311,73.9588228325122" />
+                    End="-89.2380992370806,53.794120829513" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="16.7286133898155,38.1453141180567,54.5427734375,11.6630859375"
+              BoundingBox="-79.9241472747903,29.9688933931268,70.6101953125,9.5537109375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Aggregate Output 1]"
-          TopLeft="776.555093201778,235.356303918425">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,25.0117646643241"
-              Start="0,0"
-              End="0,17.5117646643241">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,17.5117646643241" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
           Id="Package\Data Flow Task.Paths[Aggregate Output 11]"
-          TopLeft="573.855092781353,238.415127445156">
+          TopLeft="788.140807523225,268.047480360358">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -2429,31 +2659,19 @@ where [refTable].[UserKey] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Sort Output]"
-          TopLeft="570.126521376349,305.02689210948">
+          Id="Package\Data Flow Task.Paths[Aggregate Output 1]"
+          TopLeft="990.84080794365,264.988656833628">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="76.4476193045883,28.5529408316809"
+              EndConnector="0,25.0117646643241"
               Start="0,0"
-              End="76.4476193045883,21.0529408316809">
+              End="0,17.5117646643241">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,12.9228405417035" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,12.9228405417035"
-                    Point2="0,16.9228405417035"
-                    Point3="4,16.9228405417035" />
-                  <mssgle:LineSegment
-                    End="72.4476193045883,16.9228405417035" />
-                  <mssgle:CubicBezierSegment
-                    Point1="72.4476193045883,16.9228405417035"
-                    Point2="76.4476193045883,16.9228405417035"
-                    Point3="76.4476193045883,20.9228405417035" />
-                  <mssgle:LineSegment
-                    End="76.4476193045883,21.0529408316809" />
+                    End="0,17.5117646643241" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -2462,206 +2680,140 @@ where [refTable].[UserKey] = ?</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
+        <NodeLayout
+          Size="192,41.6"
+          Id="Package\Data Flow Task\Creation and like events"
+          TopLeft="129.591837010561,127.815125938385" />
         <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Sort Output1]"
-          TopLeft="773.097950370485,301.968068582749">
+          Id="Package\Data Flow Task.Paths[Lookup Match Output]"
+          TopLeft="673.367347989025,42.7695378484611">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-85.9904763562137,31.6117643584118"
+              EndConnector="97.2959189576378,0"
               Start="0,0"
-              End="-85.9904763562137,24.1117643584118">
+              End="89.7959189576378,0">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,14.7357530221807" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.7357530221807"
-                    Point2="0,18.7357530221807"
-                    Point3="-4,18.7357530221807" />
-                  <mssgle:LineSegment
-                    End="-81.9904763562137,18.7357530221807" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-81.9904763562137,18.7357530221807"
-                    Point2="-85.9904763562137,18.7357530221807"
-                    Point3="-85.9904763562137,22.7357530221807" />
-                  <mssgle:LineSegment
-                    End="-85.9904763562137,24.1117643584118" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Derived Column Output]"
-          TopLeft="288.434014285291,327.193279241019">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="33.9047637579794,32.764700254303"
-              Start="0,0"
-              End="33.9047637579794,25.264700254303">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,9.30648030735978" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,9.30648030735978"
-                    Point2="0,13.3064803073598"
-                    Point3="4,13.3064803073598" />
-                  <mssgle:LineSegment
-                    End="29.9047637579794,13.3064803073598" />
-                  <mssgle:CubicBezierSegment
-                    Point1="29.9047637579794,13.3064803073598"
-                    Point2="33.9047637579794,13.3064803073598"
-                    Point3="33.9047637579794,17.3064803073598" />
-                  <mssgle:LineSegment
-                    End="33.9047637579794,25.264700254303" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Creation Events]"
-          TopLeft="302.205444709937,401.557979495322">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-89.2380992370798,61.2941208295129"
-              Start="0,0"
-              End="-89.2380992370798,53.7941208295129">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,20.9688933931267" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,20.9688933931267"
-                    Point2="0,24.9688933931267"
-                    Point3="-4,24.9688933931267" />
-                  <mssgle:LineSegment
-                    End="-85.2380992370798,24.9688933931267" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-85.2380992370798,24.9688933931267"
-                    Point2="-89.2380992370798,24.9688933931267"
-                    Point3="-89.2380992370798,28.9688933931267" />
-                  <mssgle:LineSegment
-                    End="-89.2380992370798,53.7941208295129" />
+                    End="89.7959189576378,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-79.9241472747899,29.9688933931267,70.6101953125,9.5537109375"
+              BoundingBox="-3.2934272399311,5,96.3827734375,11.609375"
               RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Like Events]"
-          TopLeft="342.472111376604,401.557979495322">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="74.1483043586232,61.6773153497719"
-              Start="0,0"
-              End="74.1483043586232,54.1773153497719">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,21.1249922651832" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,21.1249922651832"
-                    Point2="0,25.1249922651832"
-                    Point3="4,25.1249922651832" />
-                  <mssgle:LineSegment
-                    End="70.1483043586232,25.1249922651832" />
-                  <mssgle:CubicBezierSegment
-                    Point1="70.1483043586232,25.1249922651832"
-                    Point2="74.1483043586232,25.1249922651832"
-                    Point3="74.1483043586232,29.1249922651832" />
-                  <mssgle:LineSegment
-                    End="74.1483043586232,54.1773153497719" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="11.6015740543116,30.1249922651832,50.94515625,9.7294921875"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Data Flow Task.Paths[Merge Join Output]"
-          TopLeft="602.040807347604,355.979832941161">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-211.473459728979,-49.586553700142"
-              Start="0,0"
-              End="-203.973459728979,-49.586553700142">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="-101.73672986449,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-101.73672986449,0"
-                    Point2="-105.73672986449,0"
-                    Point3="-105.73672986449,-4" />
-                  <mssgle:LineSegment
-                    End="-105.73672986449,-45.586553700142" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-105.73672986449,-45.586553700142"
-                    Point2="-105.73672986449,-49.586553700142"
-                    Point3="-109.73672986449,-49.586553700142" />
-                  <mssgle:LineSegment
-                    End="-203.973459728979,-49.586553700142" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[Lookup Match Output1]"
-          TopLeft="486.25714351249,88.8252111288457">
+          TopLeft="454.216327117753,48.9554622127867">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="115.355092303451,0"
+              EndConnector="99.1510208712717,0"
               Start="0,0"
-              End="107.855092303451,0">
+              End="91.6510208712717,0">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="107.855092303451,0" />
+                    End="91.6510208712717,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="5.73615943297532,5,96.3827734375,11.609375"
+              BoundingBox="-2.36587628311414,5,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
+          TopLeft="91.7877550368753,65.5495798635323">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="133.804081973685,62.2655460748529"
+              Start="0,0"
+              End="133.804081973685,54.7655460748529">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.1327730374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,27.1327730374265"
+                    Point2="0,31.1327730374265"
+                    Point3="4,31.1327730374265" />
+                  <mssgle:LineSegment
+                    End="129.804081973685,31.1327730374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="129.804081973685,31.1327730374265"
+                    Point2="133.804081973685,31.1327730374265"
+                    Point3="133.804081973685,35.1327730374265" />
+                  <mssgle:LineSegment
+                    End="133.804081973685,54.7655460748529" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[Creation and likes]"
+          TopLeft="256.258503677228,127.815125938385">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="138.757823440525,-54.3999998632601"
+              Start="0,0"
+              End="138.757823440525,-46.8999998632601">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-18.0297520107417" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-18.0297520107417"
+                    Point2="0,-22.0297520107417"
+                    Point3="4,-22.0297520107417" />
+                  <mssgle:LineSegment
+                    End="134.757823440525,-22.0297520107417" />
+                  <mssgle:CubicBezierSegment
+                    Point1="134.757823440525,-22.0297520107417"
+                    Point2="138.757823440525,-22.0297520107417"
+                    Point3="138.757823440525,-26.0297520107417" />
+                  <mssgle:LineSegment
+                    End="138.757823440525,-46.8999998632601" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="29.3038140640127,-17.0297520107417,80.1501953125,9.7490234375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\DimUser">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
 </Objects>]]></DTS:DesignTimeProperties>
 </DTS:Executable>

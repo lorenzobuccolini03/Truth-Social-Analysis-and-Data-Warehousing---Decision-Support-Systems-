@@ -1,0 +1,215 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="1f628c46-aa0a-4349-ac80-4a934a831326" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>User</ID>
+  <Name>User</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-149" scrolltop="-4964" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="4255" y="13314" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimUser_IS" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3916" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004c0f00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimUser_IS" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-149</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4964</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="dbeb29bc-5f79-4b93-baa0-ad10d06f805b">
+    <DataSourceViewID>Group ID 25 DB</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="dcad32e6-6925-44fe-843c-d31107af50d2">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="53e46213-9459-4b40-9e6b-ef98a0cfdf6a">
+      <ID>User Key</ID>
+      <Name>Username</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3bcfec1e-1916-487e-885b-5bfc70f0b34b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a583ff53-d130-4412-bb33-e0bf942df045">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>UserKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="775a1b98-2f99-41b9-8a53-776de21b4b6e">
+        <DataType>WChar</DataType>
+        <DataSize>255</DataSize>
+        <NullProcessing>Preserve</NullProcessing>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="a198f669-3eea-4331-8cfc-0a633617bb05">
+          <TableID>dbo_DimUser_IS</TableID>
+          <ColumnID>Username</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="02ef0896-8e82-4fdc-9f19-d97571291b8b">
+          <AttributeID>Source User ID</AttributeID>
+          <Name>SourceUserID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0627c5d8-29c4-4400-aad4-a9c2fcfdc8c8">
+          <AttributeID>Followers Count</AttributeID>
+          <Name>FollowersCount</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="234ced74-aa70-4370-a468-371288171f30">
+          <AttributeID>Following Count</AttributeID>
+          <Name>FollowingCount</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8cc7d7a0-0c0c-4040-af77-e754264c9320">
+          <AttributeID>Account Creation Date</AttributeID>
+          <Name>AccountCreationDate</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e5db77f0-51be-467f-8777-001ada932fe4">
+          <AttributeID>Is Donald Trump</AttributeID>
+          <Name>IsDonaldTrump</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="902c0e5d-119c-49f4-b831-a50e0ef598cb">
+      <ID>Source User ID</ID>
+      <Name>SourceUserID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e33f7765-c2c8-47a3-a4e3-337f42649991">
+          <DataType>BigInt</DataType>
+          <NullProcessing>ZeroOrBlank</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9dde9493-a0e3-49e1-9082-4bef448124ac">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>SourceUserID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f40bb014-38e4-4b21-a5f0-c1fd2b1056f4">
+      <ID>Followers Count</ID>
+      <Name>FollowersCount</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5fa71925-c611-41a3-9094-947ca630cbc9">
+          <DataType>BigInt</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6be74678-70f1-4e28-9f0e-7583d7f2ca1b">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>FollowersCount</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d78650c4-9dcd-44ee-9ee5-cca61b7a8a61">
+      <ID>Following Count</ID>
+      <Name>FollowingCount</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a430ed56-1c1c-401f-bad6-9f946aa7cbaa">
+          <DataType>BigInt</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="94244ce2-642f-4979-ae38-4393b9f8ee6f">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>FollowingCount</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="44637350-d889-4f6a-97a7-011e434f455b">
+      <ID>Account Creation Date</ID>
+      <Name>AccountCreationDate</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="cf25e5a3-e5da-4271-b1d1-34ae43ddaf89">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <NullProcessing>ZeroOrBlank</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="322dd081-aac7-4674-a2ce-24f9119cfa8b">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>AccountCreationDate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="19d63e20-5077-4ca0-aff4-847ce7323353">
+      <ID>Is Donald Trump</ID>
+      <Name>IsDonaldTrump</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="54a2d50a-a14d-4576-8acf-9b575a96a2b1">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c37abcb4-873d-41e1-9353-d622c75af236">
+            <TableID>dbo_DimUser_IS</TableID>
+            <ColumnID>IsDonaldTrump</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

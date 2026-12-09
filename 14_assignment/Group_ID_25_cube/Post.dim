@@ -1,0 +1,359 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8f87fa43-cb99-4191-9b2d-1a02f0a4f824" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Post</ID>
+  <Name>Post</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-350" scrolltop="-4157" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="5419" y="13695" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimPost_IS" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3514" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000ba0d000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimPost_IS" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-350</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4157</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="192">
+            <Shape Id="Post Key" Expanded="true">
+              <Attributes>
+                <Attribute Id="Post Key" />
+                <Attribute Id="GIF Count" />
+                <Attribute Id="Is Reply" />
+                <Attribute Id="Is Retruth" />
+                <Attribute Id="Is Retruth Of Trump" />
+                <Attribute Id="JPG Count" />
+                <Attribute Id="PNG Count" />
+                <Attribute Id="Publication Date" />
+                <Attribute Id="Publication Time" />
+                <Attribute Id="Retruthed Post Key" />
+                <Attribute Id="Text Length" />
+                <Attribute Id="Word Count" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Category" Expanded="false">
+              <Attributes>
+                <Attribute Id="Category" />
+              </Attributes>
+              <Position x="265" y="20" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="29814c75-a420-49df-a637-fae167d1151b">
+    <DataSourceViewID>Group ID 25 DB</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="ebc68af8-970d-43d8-9a02-c53f6442239b">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="de8a1ac2-bfca-44a2-a4f8-277f5c4c0ea9">
+      <ID>Post Key</ID>
+      <Name>IntegratedPostID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7cb845f2-448a-429a-b454-4f0a610cc16c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="353658f0-b9ea-40df-ab5a-ade5c8a972ae">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>PostKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="0c4d62ac-ca34-4648-afed-c6fb7263020f">
+        <DataType>WChar</DataType>
+        <NullProcessing>Preserve</NullProcessing>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="ce04c451-e38f-43de-a7bd-c1216e231be0">
+          <TableID>dbo_DimPost_IS</TableID>
+          <ColumnID>IntegratedPostID</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="e6c9321b-f1e0-4baf-9d84-7ae94c384c06">
+          <AttributeID>Publication Date</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>PublicationDate</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="7fc44eec-68ba-4bfc-a580-69d3de5b131c">
+          <AttributeID>Publication Time</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>PublicationTime</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="911e3950-bb87-4988-bf68-92dec8055cb4">
+          <AttributeID>Category</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>Category</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="033271e8-3281-41c2-88eb-a2e5107ddada">
+          <AttributeID>Is Retruth</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>Is_Retruth</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9a7bf26d-103b-4d3d-b0e4-6f732033ea00">
+          <AttributeID>Is Reply</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>Is_Reply</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f4edcbc6-7350-471d-855a-2d28f1057722">
+          <AttributeID>Retruthed Post Key</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>RetruthedPostKey</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c59f629a-844f-470f-81ed-27f7c39424c3">
+          <AttributeID>Is Retruth Of Trump</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>Is_Retruth_Of_Trump</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="154174d3-2e37-45fd-8f07-297809fb7c86">
+          <AttributeID>Text Length</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>TextLength</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5413210e-a593-4e74-8688-2ba8462ab1cc">
+          <AttributeID>Word Count</AttributeID>
+          <RelationshipType>Rigid</RelationshipType>
+          <Name>WordCount</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c95c5e89-8e89-4823-9e0c-7901d1c60ee6">
+      <ID>Publication Date</ID>
+      <Name>PublicationDate</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="03028e74-e783-4b41-8874-8e44022da1e0">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1381f673-5203-4a92-b956-52057f260172">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>PublicationDate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="28e323b1-7f3d-4b05-b110-5dfb3552e362">
+      <ID>Publication Time</ID>
+      <Name>PublicationTime</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6883c82d-ffca-4c8a-8fd2-d0b079b813bb">
+          <DataType>WChar</DataType>
+          <DataSize>8</DataSize>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5fbbc825-6f61-4126-91ca-72ca372d1ee8">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>PublicationTime</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="87401864-ee7b-4204-be30-3471bff803c5">
+      <ID>Category</ID>
+      <Name>Category</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="46c41a4d-564c-4fd7-8d01-549109324b2f">
+          <DataType>WChar</DataType>
+          <DataSize>255</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5f251383-fa3d-4ac5-b667-c2908c0e5045">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>Category</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="364efa14-c25e-4572-8963-6de11981e86d">
+      <ID>Is Retruth</ID>
+      <Name>Is_Retruth</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="04f050c0-27d4-46fb-9b37-1c4f54678663">
+          <DataType>Boolean</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5fd46ec0-1fc2-4dfb-a7c7-8fb5b47b24c5">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>Is_Retruth</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3ede769e-6a24-40ab-a4e5-d16196f42863">
+      <ID>Is Reply</ID>
+      <Name>Is_Reply</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="195a02c5-e7aa-42c4-8560-5327d5a7d28d">
+          <DataType>Boolean</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1376a798-9d8d-4f0d-8593-0b384d9a0345">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>Is_Reply</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="69a86eef-1eea-4972-a072-6d251d2fb3a6">
+      <ID>Retruthed Post Key</ID>
+      <Name>RetruthedPostKey</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="430f7329-d234-415e-938c-247bd3a6c333">
+          <DataType>Integer</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="16dd3288-0f08-4a77-be77-5a6190840802">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>RetruthedPostKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6afff642-fd82-4e05-814f-f37989febceb">
+      <ID>Is Retruth Of Trump</ID>
+      <Name>Is_Retruth_Of_Trump</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="51ad000c-58cf-4867-a868-dc00daac6b41">
+          <DataType>Boolean</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fae552bc-55aa-4d17-9af5-e77af2585798">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>IsRetruthOfTrump</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d2799b4d-79ef-41cb-ab23-9ef26c1e01de">
+      <ID>Text Length</ID>
+      <Name>TextLength</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bf7750b1-2ad8-48fc-b31c-94f6ddd4d267">
+          <DataType>Integer</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="85760585-0687-4b67-adf3-ee3a433537fb">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>TextLength</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d267413e-c1a9-4984-b6e8-288fcf95ca21">
+      <ID>Word Count</ID>
+      <Name>WordCount</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="592b92bb-0b22-429a-a4c9-776303fff407">
+          <DataType>Integer</DataType>
+          <NullProcessing>Preserve</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5a373997-34ac-4d85-b2c0-93de8e5a790a">
+            <TableID>dbo_DimPost_IS</TableID>
+            <ColumnID>WordCount</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="513d5072-ca39-4b92-b72e-9c739da474e3">
+      <ID>Hierarchy</ID>
+      <Name>Post classification</Name>
+      <Levels>
+        <Level dwd:design-time-name="11ce710a-06a0-447e-92cf-121d28c613ce">
+          <ID>Category</ID>
+          <Name>Category</Name>
+          <SourceAttributeID>Category</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="bd8cbf7d-c808-4a9d-94cf-4c85706d4015">
+          <ID>IntegratedPostID</ID>
+          <Name>IntegratedPostID</Name>
+          <SourceAttributeID>Post Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

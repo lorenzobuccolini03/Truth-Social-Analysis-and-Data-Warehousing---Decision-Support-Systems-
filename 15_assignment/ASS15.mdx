@@ -1,0 +1,5 @@
+--- Assignment 15 ---
+
+select [Measures].[Event Count] on columns,
+  Nonempty(([Event Date].[Year].[Year],[Event Date].[Month].[Month],[Actor User].[Username].Members))on rows
+from [Group ID 25 Cube]
