@@ -1,0 +1,100 @@
+---   assignment 16 ---
+ 
+with
+--- rename the outputs
+member [Measures].[Average_yearly_Media_StorageMB] as
+    [Measures].[EstimatedMediaStorageMB],
+    format_string = "#,##0.00"
+member [Measures].[Total_Media_StorageMB] as
+    [Measures].[EstimatedMediaStorageMB],
+    format_string = "#,##0.00"
+
+    -- The storage of a post is mesure when teh post where published so,
+    -- we use the publication date from the post dimension.
+
+ --- compute for a given year (from the begining to te end day), the average storage and the total media storage
+member [Post].[PublicationDate].[2022] as
+    case
+    ---  the total media storage
+        when [Measures].currentmember is [Measures].[Total_Media_StorageMB]
+        then
+           sum(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2022-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2022-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+        else
+        -- the average media for a given post
+            avg(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2022-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2022-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+    end, solve_order = 1
+
+member [Post].[PublicationDate].[2023] as
+    case
+        when [Measures].currentmember is [Measures].[Total_Media_StorageMB]
+        then
+            sum(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2023-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2023-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+        else
+            avg(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2023-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2023-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+    end, solve_order = 1
+
+member [Post].[PublicationDate].[2024] as
+    case
+        when [Measures].currentmember is [Measures].[Total_Media_StorageMB]
+        then
+            sum(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2024-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2024-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+        else
+            avg(
+                filter(
+                    [Post].[PublicationDate].[PublicationDate].members,
+                    [Post].[PublicationDate].currentmember.name >= "2024-01-01"
+                    and [Post].[PublicationDate].currentmember.name <= "2024-12-31"
+                ), [Measures].[EstimatedMediaStorageMB]
+            )
+    end, solve_order = 1
+
+  --- grand total: total number of storage used for all years
+member [Post].[PublicationDate].[Grand Total] as
+    case
+        when [Measures].currentmember is [Measures].[Total_Media_StorageMB]
+        then
+            sum(
+                [Post].[PublicationDate].[PublicationDate].members,
+                [Measures].[EstimatedMediaStorageMB]
+            )
+        else null
+    end, solve_order = 1
+
+    -- This main querry output for each year, the total storage and the average storage.
+select {[Measures].[Average_yearly_Media_StorageMB],[Measures].[Total_Media_StorageMB]
+    } on columns,
+    {[Post].[PublicationDate].[2022], [Post].[PublicationDate].[2023],
+    [Post].[PublicationDate].[2024],[Post].[PublicationDate].[Grand Total] } on rows
+from [Group ID 25 Cube]
+
+

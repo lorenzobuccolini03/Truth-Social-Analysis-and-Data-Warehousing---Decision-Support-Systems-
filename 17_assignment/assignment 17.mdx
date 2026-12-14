@@ -1,0 +1,19 @@
+
+    ----  Assignment 17  -----
+    --For each post category, show the percentage increase or decrease
+    --in events compared to the previous year.
+
+with 
+  member Previous_year as 
+ (ParallelPeriod(  [Event Date].[Calendar].[Year], 1, [Event Date].[Calendar].currentmember),
+   [Measures].[Event Count])
+
+  member Diff as [Measures].[Event Count] - Previous_year
+
+  member Change_in_percentage  as  
+     iif (previous_year = 0, 'null', diff/previous_year),  format_string="Percent"
+
+select  {[Measures].[Event Count],diff, Change_in_percentage} on columns,
+  nonempty(([Post].[Post classification].[Category],[Event Date].[Calendar].[Year])) on rows
+from [Group ID 25 Cube]
+ 

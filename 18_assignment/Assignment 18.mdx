@@ -1,0 +1,31 @@
+--- Assignment 18 ----
+-- For each season, list the categories where the number of likes exceeds  the average of 
+-- the same season in the previous year. Also, report the increase as a percentage.
+
+with
+-- compute the average number of likes across all post categories in 
+-- the same season of the previous year.
+  member previous_season_average as
+     avg([Post].[Post classification].[Category], 
+        (parallelperiod([Event Date].[Calendar].[Year], 1,[Event Date].[Calendar].currentmember),
+     [Measures].[Event Count]) )
+
+  -- compute the number of  likes of the current season
+  member current_likes as  [Measures].[Event Count]
+
+  -- difference between likes: the diff is set to null if the previous 
+  -- month do not exist
+  member diff as 
+   iif (previous_season_average = 0,null, current_likes - previous_season_average)
+
+   -- increase percentage
+   member change_in_percentage as 
+     iif( previous_season_average = 0,null, diff/ previous_season_average), format_string="Percent"
+    
+    -- main query: only output categories with diff >0
+select { previous_season_average, current_likes, change_in_percentage} on columns,
+  nonempty( filter ( ([Post].[Post classification].[Category], [Event Date].[Calendar].[Season],[Event Date].[Year].[Year]), 
+         diff > 0 ) )on rows 
+
+from [Group ID 25 Cube]
+where [Event Type].[EventTypeCode].&[LI]
