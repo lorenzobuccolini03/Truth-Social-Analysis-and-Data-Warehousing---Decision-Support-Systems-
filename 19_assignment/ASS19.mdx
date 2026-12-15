@@ -1,0 +1,76 @@
+WITH
+MEMBER [Measures].[Trump Likes] AS
+    CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[LI],
+        [Post Author].[SourceUserID].&[27]
+    ), 0)
+
+MEMBER [Measures].[Trump Reposts] AS
+    CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[RET],
+        [Post Author].[SourceUserID].&[27]
+    ), 0)
+
+MEMBER [Measures].[Likes with Known Author] AS
+    CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[LI],
+        [Post Author].[Username].DefaultMember
+    ), 0)
+    - CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[LI],
+        [Post Author].[Username].&[1]
+    ), 0)
+
+MEMBER [Measures].[Reposts with Known Author] AS
+    CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[RET],
+        [Post Author].[Username].DefaultMember
+    ), 0)
+    - CoalesceEmpty((
+        [Measures].[Event Count],
+        [Event Type].[EventTypeCode].&[RET],
+        [Post Author].[Username].&[1]
+    ), 0)
+
+MEMBER [Measures].[Trump Like Share] AS
+    IIF([Measures].[Likes with Known Author] > 0,
+        [Measures].[Trump Likes] / [Measures].[Likes with Known Author],
+        NULL),
+    FORMAT_STRING = '0.00%'
+
+MEMBER [Measures].[Trump Repost Share] AS
+    IIF([Measures].[Reposts with Known Author] > 0,
+        [Measures].[Trump Reposts] / [Measures].[Reposts with Known Author],
+        NULL),
+    FORMAT_STRING = '0.00%'
+
+MEMBER [Measures].[Repost-Like Gap pp] AS
+    100.0 * ([Measures].[Trump Repost Share] - [Measures].[Trump Like Share]),
+    FORMAT_STRING = '0.00'
+
+SET [Comparable Month-Categories] AS
+    Filter(
+        [Event Date].[Year].[Year].Members
+        * [Event Date].[Month].[Month].Members
+        * [Post].[Category].[Category].Members,
+        [Measures].[Likes with Known Author] > 0
+        AND [Measures].[Reposts with Known Author] > 0
+    )
+
+SELECT
+    {
+        [Measures].[Trump Likes],
+        [Measures].[Likes with Known Author],
+        [Measures].[Trump Like Share],
+        [Measures].[Trump Reposts],
+        [Measures].[Reposts with Known Author],
+        [Measures].[Trump Repost Share],
+        [Measures].[Repost-Like Gap pp]
+    } ON COLUMNS,
+    [Comparable Month-Categories] ON ROWS
+FROM [Group ID 25 Cube];
